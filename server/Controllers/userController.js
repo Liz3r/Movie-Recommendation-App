@@ -10,7 +10,7 @@ export async function register(req, res) {
         return res.status(404).send({message: "Missing required fields"});
     
     try{
-        const resp = userService.register(username, email, password);
+        const resp = await userService.register(username, email, password);
         if(resp.success === true){
             const data = resp.data;
             return res.status(201).send({message: `User ${data.username} registred`});

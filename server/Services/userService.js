@@ -12,6 +12,7 @@ export async function register(username, email, password){
     try {
         const user = await userRepo.registerUser(username, email, passwordHash);
     
+        console.log("service data: ", user)
         if(user){
             return {
                 success: true,
@@ -21,6 +22,7 @@ export async function register(username, email, password){
     } catch (err) {
         if(err instanceof Neo4jError){
             if(err.code === 'Neo.ClientError.Schema.ConstraintValidationFailed'){
+                console.log("user exists constraint")
                 return {
                     success: false,
                     error: {

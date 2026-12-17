@@ -5,17 +5,13 @@ import { addMovies } from './movieService.js';
 
 async function seedData(){
     try{
-        const filePath = new URL("./databaseInitData.json", import.meta.url);
+        const filePath = new URL("../Data/databaseInitData.json", import.meta.url);
         const rawData = await readFile(filePath, 'utf-8');
         const parseData = JSON.parse(rawData);
         console.log("Parsed movies count: ", parseData.length);
 
-
-
         const res = await addMovies(parseData);
-        // for(let m of res.results){
-        //     //m.movieId
-        // }
+
     }catch(err){
         console.log(err);
         throw err;
@@ -37,6 +33,6 @@ export async function initDatabase(){
         await session.close();
     }
     
-    //seedData();
+    seedData();
     console.log('DB populated');
 }

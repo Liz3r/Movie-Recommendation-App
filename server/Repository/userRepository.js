@@ -10,13 +10,13 @@ export async function registerUser(username, email, passwordHash){
         //will violate user uniqueness constraints and throw error if user exists (handled in service)
         const result = await session.run(
             `create (u:User { 
-                    email: $email
                     username: $username, 
+                    email: $email,
                     password: $passwordHash
                 })
             return u;`
             , {username, email, passwordHash});
-        
+
         const resp = result.records.map(toUser)
 
         return resp[0];
