@@ -1,9 +1,9 @@
 ## **Pokretanje i korišćenje aplikacije:** <br>
 
-### **1 Docker**
+### **1. Docker**
 Aplikacija se može pokrenuti iz docker-a komandom: docker compose up --build
 iz root direktorijuma
-### **2 Manualno**
+### **2. Ručno**
 - instalirati npm zavisnosti (node modules) komadnom: nmp install
 - pokrenuti neo4j komandom 'neo4j console' iz bin direktorijuma neo4j-a 
 - pokrenuti express iz početnog direktorijuma aplikacije komandom: npm run server
