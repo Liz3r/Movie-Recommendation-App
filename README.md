@@ -10,6 +10,11 @@ iz root direktorijuma
 - pokrenuti react aplikaciju iz početnog direktorijuma aplikacije komandom: npm start
 
 ## **Opis**
+
+Frontend: React <br>
+Backend: express js <br>
+Database: Neo4J <br>
+
 Aplikacija demonstrira praktičnu upotrebu graph baze podataka NEO4J <br>
 Korisnik nakon registracije i logovanja (autentifikacija obezbedjena pomoću JWT) ima mogućnost
 pretrage filmova po imenu, režiseru ili glumcima kao i prikaz detalja, ostavljanje ocene i
