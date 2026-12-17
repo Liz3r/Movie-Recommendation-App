@@ -1,15 +1,15 @@
-# **Pokretanje i korišćenje aplikacije:** <br>
+## **Pokretanje i korišćenje aplikacije:** <br>
 
-## **1 Docker**
+### **1 Docker**
 Aplikacija se može pokrenuti iz docker-a komandom: docker compose up --build
 iz root direktorijuma
-## **2 Manualno**
+### **2 Manualno**
 - instalirati npm zavisnosti (node modules) komadnom: nmp install
 - pokrenuti neo4j komandom 'neo4j console' iz bin direktorijuma neo4j-a 
 - pokrenuti express iz početnog direktorijuma aplikacije komandom: npm run server
 - pokrenuti react aplikaciju iz početnog direktorijuma aplikacije komandom: npm start
 
-# **Opis**
+## **Opis**
 Aplikacija demonstrira praktičnu upotrebu graph baze podataka NEO4J
 Korisnik nakon registracije i logovanja (autentifikacija obezbedjena pomoću JWT) ima mogućnost
 pretrage filmova po imenu, režiseru ili glumcima kao i prikaz detalja, ostavljanje ocene i
@@ -28,7 +28,7 @@ Suštinska funkcija i use-case graf baze podataka u ovom kontekstu je preporuka 
 	kao i korisnik koji traži preporuku, rangiraju se po sličnosti interakcija, a onda
 	se, kao rezultat, dobijaju filmovi koje su takvi korisnici visoko ocenili.
 	
-# **Prikaz**
-<img src="docs/images/Screenshot_8.png" width="600" />
-<img src="docs/images/Screenshot_3.png" width="600" />
-<img src="docs/images/Screenshot_5.png" width="600" />
+## **Prikaz**
+<img src="docs/images/Screenshot_8.png" width="100%" />
+<img src="docs/images/Screenshot_3.png" width="100%" />
+<img src="docs/images/Screenshot_5.png" width="100%" />
