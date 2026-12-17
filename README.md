@@ -1,7 +1,7 @@
-## **Pokretanje i korišćenje aplikacije:** <br>
+## **Pokretanje** <br>
 
 ### **1. Docker**
-Aplikacija se može pokrenuti iz docker-a komandom: docker compose up --build
+Aplikacija se može pokrenuti pomoću docker-a komandom: docker compose up --build
 iz root direktorijuma
 ### **2. Ručno**
 - instalirati npm zavisnosti (node modules) komadnom: nmp install
@@ -10,7 +10,7 @@ iz root direktorijuma
 - pokrenuti react aplikaciju iz početnog direktorijuma aplikacije komandom: npm start
 
 ## **Opis**
-Aplikacija demonstrira praktičnu upotrebu graph baze podataka NEO4J
+Aplikacija demonstrira praktičnu upotrebu graph baze podataka NEO4J <br>
 Korisnik nakon registracije i logovanja (autentifikacija obezbedjena pomoću JWT) ima mogućnost
 pretrage filmova po imenu, režiseru ili glumcima kao i prikaz detalja, ostavljanje ocene i
 preporukama sličnih korisnika.
